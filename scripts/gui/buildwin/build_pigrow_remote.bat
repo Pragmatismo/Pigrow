@@ -47,6 +47,7 @@ py -m PyInstaller ^
   --hidden-import panels.power_pnl ^
   --hidden-import panels.watering_pnl ^
   --hidden-import panels.graphs_pnl ^
+  --hidden-import panels.calculators_pnl ^
   --hidden-import panels.datawall_pnl ^
   --hidden-import panels.display_pnl ^
   --hidden-import panels.userlog_pnl ^
